@@ -9,7 +9,7 @@ AI 코딩 에이전트(Claude Code)로 빠르게 만들고, 결과가 맞는지 
 
 ### 대표 프로젝트
 
-**[눈치코치](https://portfolio.yoonolee0419.workers.dev/projects/nunchi-coach/)** · 2026 코드잇 창업경진대회 본선(55팀 중 10팀) · 아이디어상\
+**[눈치코치](https://github.com/Leeyuno0419/nunchi-coach)** · 2026 코드잇 창업경진대회 본선(55팀 중 10팀) · 아이디어상\
 라이브 코딩 수업에서 막혀도 말하지 못하는 수강생을 화면 속 에러로 먼저 알아채고, 정답 대신 단계별 힌트를 주는 학습 코치. 혼자 2주 만에 MVP와 자동 테스트 268개를 만들었고, 처음 보는 실제 화면에서 0.46이던 에러 검출 정확도를 0.86까지 올렸습니다.
 
 **[CrowdSight](https://github.com/Leeyuno0419/Triple-Y)** · 3인 팀 팀장\
